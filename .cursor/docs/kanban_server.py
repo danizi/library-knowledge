@@ -230,16 +230,38 @@ def read_source(rel):
     return target.read_text(encoding="utf-8"), str(stat.st_mtime_ns), True
 
 
+def unique_index_entries():
+    """同一 path 在 INDEX 里可能出现多次（如 ACT/FG 交界 Demo）。看板只留一张。"""
+    seen = set()
+    unique = []
+    for entry in index_entries():
+        path = entry["path"]
+        if path in seen:
+            continue
+        seen.add(path)
+        unique.append(entry)
+    return unique
+
+
+def find_legacy_row(stored, path, card_id):
+    """旧种子卡 id 不是 path:…，但 path 相同；迁移列状态后删掉旧行。"""
+    for row in stored.values():
+        if row["id"] == card_id:
+            continue
+        if (row["path"] or "") == path:
+            return row
+    return None
+
+
 def sync_from_index(conn):
     stored = {row["id"]: row for row in conn.execute("SELECT * FROM cards").fetchall()}
-    seen = set()
-    for position, entry in enumerate(index_entries()):
+    fresh_ids = set()
+    for position, entry in enumerate(unique_index_entries()):
         file_body, mtime, exists = read_source(entry["path"])
         card_id = "path:" + entry["path"]
-        while card_id in seen:
-            card_id += "-2"
-        seen.add(card_id)
+        fresh_ids.add(card_id)
         row = stored.get(card_id)
+        legacy = None if row else find_legacy_row(stored, entry["path"], card_id)
         if exists:
             body = file_body
             source_mtime = mtime
@@ -248,9 +270,15 @@ def sync_from_index(conn):
             source_mtime = ""
         if row and row["source_mtime"] == source_mtime and (row["body"] or "").strip():
             body = row["body"]
-        column = row["column_name"] if row else derive_column(entry["line"], file_body, exists)
-        if column not in ("todo", "doing", "review", "done"):
-            column = "doing"
+        elif legacy and (legacy["body"] or "").strip() and not exists:
+            body = legacy["body"]
+        column = None
+        if row and row["column_name"] in ("todo", "doing", "review", "done"):
+            column = row["column_name"]
+        elif legacy and legacy["column_name"] in ("todo", "doing", "review", "done"):
+            column = legacy["column_name"]
+        if column is None:
+            column = derive_column(entry["line"], file_body, exists)
         summary = one_line(file_body) if exists else one_line(entry["line"])
         upsert(conn, {
             "id": card_id,
@@ -268,15 +296,20 @@ def sync_from_index(conn):
             "position": position,
             "source_mtime": source_mtime,
         })
+        if legacy:
+            conn.execute("DELETE FROM cards WHERE id = ?", (legacy["id"],))
+            stored.pop(legacy["id"], None)
+    orphans = [card_id for card_id in stored if card_id not in fresh_ids]
+    for card_id in orphans:
+        conn.execute("DELETE FROM cards WHERE id = ?", (card_id,))
     conn.commit()
 
 
 def list_cards(conn):
     sync_from_index(conn)
+    fresh = {("path:" + entry["path"]) for entry in unique_index_entries()}
     rows = conn.execute("SELECT * FROM cards ORDER BY position, title").fetchall()
-    fresh = {("path:" + entry["path"]) for entry in index_entries()}
-    return [card_from_row(row) for row in rows if row["id"] in fresh or row["id"].startswith("path:")]
-
+    return [card_from_row(row) for row in rows if row["id"] in fresh]
 
 def seed_if_empty(conn):
     count = conn.execute("SELECT COUNT(*) FROM cards").fetchone()[0]
@@ -493,19 +526,10 @@ class Handler(BaseHTTPRequestHandler):
         self.send_json(200, {"ok": True})
 
 
-class DualStackServer(ThreadingHTTPServer):
-    address_family = socket.AF_INET6
-
-    def server_bind(self):
-        self.socket.setsockopt(socket.IPPROTO_IPV6, socket.IPV6_V6ONLY, 0)
-        super().server_bind()
-
-
 def make_server():
-    try:
-        return DualStackServer(("::", PORT), Handler)
-    except OSError:
-        return ThreadingHTTPServer(("0.0.0.0", PORT), Handler)
+    # 本机部分环境下对 :: 做 IPv6 双栈 bind 会一直挂起，优先用 IPv4。
+    ThreadingHTTPServer.allow_reuse_address = True
+    return ThreadingHTTPServer(("0.0.0.0", PORT), Handler)
 
 
 def main():
