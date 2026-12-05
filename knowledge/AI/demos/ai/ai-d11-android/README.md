@@ -3,7 +3,7 @@
 这是第 3 个 Demo。先在另一个终端跑 D8：
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d8-ask
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d8-ask
 source .venv/bin/activate
 export DEEPSEEK_API_KEY="你的密钥"
 fastapi dev main.py

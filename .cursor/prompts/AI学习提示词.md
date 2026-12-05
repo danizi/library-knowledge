@@ -6,11 +6,11 @@
 
 先读：
 - INDEX.md 里 `### AI · 应用` 和 `### NFC · NFC`
-- knowledge/Android/AI学习计划.md（主线：长期胜任路线，约 6–12 个月）
-- knowledge/Android/AI练习册.md（可选：14 天 Demo 命令）
+- knowledge/AI/AI学习计划.md（主线：长期胜任路线，约 6–12 个月）
+- knowledge/AI/AI练习册.md（可选：14 天 Demo 命令）
 - .cursor/templates/card.md
 
-章已经在。计划、练习册、题库、错题库在 `knowledge/Android/`。Demo 在 `knowledge/Android/demos/ai/ai-d{天}-{主题}/`。卡片是 `AI-001` 起。题号 `AI1–`。含 `|` 的链接用尖括号。新行写「仍待审查」。
+章已经在。计划、练习册、题库、错题库在 `knowledge/AI/`。Demo 在 `knowledge/AI/demos/ai/ai-d{天}-{主题}/`。卡片是 `AI-001` 起。题号 `AI1–`。含 `|` 的链接用尖括号。新行写「仍待审查」。
 
 不把计划、题库、错题库、Demo 写到 `.cursor/memory/`。不在仓库根目录建 `note-qa`。不改 NFC 章。
 

@@ -3,7 +3,7 @@
 密钥从 https://platform.deepseek.com/api_keys 申请。不要写进文件。
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d3-deepseek
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d3-deepseek
 python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install openai

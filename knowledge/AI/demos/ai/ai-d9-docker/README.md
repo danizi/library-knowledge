@@ -3,7 +3,7 @@
 先确认 Docker Desktop 已打开。`main.py` 与 D8 相同，放在本目录。
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d9-docker
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d9-docker
 docker build -t ai-d9-ask .
 docker run --rm -p 8000:8000 -e DEEPSEEK_API_KEY="你的密钥" ai-d9-ask
 ```

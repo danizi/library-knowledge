@@ -7,7 +7,7 @@
 3. 运行：
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d10-avatar
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d10-avatar
 export DASHSCOPE_API_KEY="你的百炼密钥"
 export WORKSPACE_ID="你的业务空间ID"
 python3 avatar.py

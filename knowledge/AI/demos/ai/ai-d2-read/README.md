@@ -1,7 +1,7 @@
 # D2
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d2-read
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d2-read
 python3 read_docs.py
 ```
 

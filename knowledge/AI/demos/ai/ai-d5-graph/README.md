@@ -3,7 +3,7 @@
 官方页默认用 Anthropic。这里只改地址和模型名。
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d5-graph
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d5-graph
 python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install -U langgraph langchain langchain-openai

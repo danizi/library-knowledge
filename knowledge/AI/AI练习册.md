@@ -6,7 +6,7 @@
 原则：当天屏幕上的字没出现，不做下一天。不要先读英文文档。命令在当天 Demo 的 README。
 
 D12 默答，D13 复跑，不新建目录。  
-题号 **AI1–**。卡片 **AI-001**。Demo：`knowledge/Android/demos/ai/ai-d{天}-{主题}`。
+题号 **AI1–**。卡片 **AI-001**。Demo：`knowledge/AI/demos/ai/ai-d{天}-{主题}`。
 
 三个项目：
 
@@ -67,7 +67,7 @@ D12 默答，D13 复跑，不新建目录。
 | D13 | 复跑 | 不新建 | 只看错题库 | 错题库 |
 
 配套：[AI面试题库](AI面试题库.md) · [AI错题库](AI错题库.md)  
-Demo 目录：`knowledge/Android/demos/ai/`  
+Demo 目录：`knowledge/AI/demos/ai/`  
 每天先进入当天目录再运行。代码已经在该目录里，不要另建 `note-qa`。
 
 ---
@@ -78,7 +78,7 @@ Demo 目录：`knowledge/Android/demos/ai/`
 
 ### D0 · 打出一行字（2 h）
 
-目录：`knowledge/Android/demos/ai/ai-d0-hello/`  
+目录：`knowledge/AI/demos/ai/ai-d0-hello/`  
 对照卡：[AI-001,5 | 运行脚本](<AI-001,5 | 运行脚本.md>)。跑完后遮住「答」，默答这一问。
 
 | 时段 | 时长 | 任务 | 完成标准 |
@@ -89,7 +89,7 @@ Demo 目录：`knowledge/Android/demos/ai/`
 | 1:20–2:00 | 40 min | 默答 AI1 | 不看题库 |
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d0-hello
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d0-hello
 python3 hello.py
 ```
 
@@ -97,7 +97,7 @@ python3 hello.py
 
 ### D1 · 列表和循环（3 h）
 
-目录：`knowledge/Android/demos/ai/ai-d1-loop/`  
+目录：`knowledge/AI/demos/ai/ai-d1-loop/`  
 对照卡：[AI-001,6 | 列表循环](<AI-001,6 | 列表循环.md>)。跑完后遮住「答」。
 
 | 时段 | 时长 | 任务 | 完成标准 |
@@ -108,7 +108,7 @@ python3 hello.py
 | 2:00–3:00 | 60 min | 把第三个词改回 `ANR` | 再跑一次，仍是原来的三行 |
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d1-loop
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d1-loop
 python3 loop.py
 ```
 
@@ -116,7 +116,7 @@ python3 loop.py
 
 ### D2 · 读出笔记（3 h）
 
-目录：`knowledge/Android/demos/ai/ai-d2-read/`  
+目录：`knowledge/AI/demos/ai/ai-d2-read/`  
 对照卡：[AI-001,7 | 读文件](<AI-001,7 | 读文件.md>)。跑完后遮住「答」，默答 AI2。
 
 | 时段 | 时长 | 任务 | 完成标准 |
@@ -127,7 +127,7 @@ python3 loop.py
 | 2:10–3:00 | 50 min | 默答 AI2 | 不看题库 |
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d2-read
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d2-read
 python3 read_docs.py
 ```
 
@@ -135,7 +135,7 @@ python3 read_docs.py
 
 ### D3 · DeepSeek 第一次调用（3 h）
 
-目录：`knowledge/Android/demos/ai/ai-d3-deepseek/`  
+目录：`knowledge/AI/demos/ai/ai-d3-deepseek/`  
 对照卡：[AI-001,8 | 模型调用](<AI-001,8 | 模型调用.md>)。跑完后遮住「答」，默答 AI3。
 
 | 时段 | 时长 | 任务 | 完成标准 |
@@ -151,7 +151,7 @@ python3 read_docs.py
 
 ### D4 · 工具调用（3 h）
 
-目录：`knowledge/Android/demos/ai/ai-d4-tool/`  
+目录：`knowledge/AI/demos/ai/ai-d4-tool/`  
 对照卡：[AI-001,1 | 工具调用](<AI-001,1 | 工具调用.md>)。跑完后遮住「答」，默答 AI4。
 
 | 时段 | 时长 | 任务 | 完成标准 |
@@ -162,7 +162,7 @@ python3 read_docs.py
 | 2:10–3:00 | 50 min | 默答 AI4 | 能说出读文件的是 Python |
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d4-tool
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d4-tool
 python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install openai
@@ -174,7 +174,7 @@ python3 read_tool.py
 
 ### D5 · 计算器图（3 h）
 
-目录：`knowledge/Android/demos/ai/ai-d5-graph/`  
+目录：`knowledge/AI/demos/ai/ai-d5-graph/`  
 对照卡：[AI-001,9 | 计算器图](<AI-001,9 | 计算器图.md>)。跑完后遮住「答」。
 
 | 时段 | 时长 | 任务 | 完成标准 |
@@ -185,7 +185,7 @@ python3 read_tool.py
 | 2:20–3:00 | 40 min | 若 `init_chat_model` 报错，把报错留在终端 | 今天不改成另一道题 |
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d5-graph
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d5-graph
 python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install -U langgraph langchain langchain-openai
@@ -197,7 +197,7 @@ python3 agent.py
 
 ### D6 · 没有依据就说不知道（3 h）
 
-目录：`knowledge/Android/demos/ai/ai-d6-keyword/`  
+目录：`knowledge/AI/demos/ai/ai-d6-keyword/`  
 对照卡：[AI-001,2 | 检索](<AI-001,2 | 检索.md>)。跑完后遮住「答」，默答 AI5。
 
 | 时段 | 时长 | 任务 | 完成标准 |
@@ -208,7 +208,7 @@ python3 agent.py
 | 2:10–3:00 | 50 min | 默答 AI5 | 不看题库 |
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d6-keyword
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d6-keyword
 python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install openai
@@ -220,7 +220,7 @@ python3 keyword_ask.py
 
 ### D7 · Chroma（3 h）
 
-目录：`knowledge/Android/demos/ai/ai-d7-chroma/`  
+目录：`knowledge/AI/demos/ai/ai-d7-chroma/`  
 对照卡：[AI-001,10 | Chroma](<AI-001,10 | Chroma.md>)。跑完后遮住「答」。
 
 | 时段 | 时长 | 任务 | 完成标准 |
@@ -231,7 +231,7 @@ python3 keyword_ask.py
 | 2:20–3:00 | 40 min | 下载失败就停在这一天 | 不把 D6 的结果说成 Chroma |
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d7-chroma
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d7-chroma
 python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install chromadb
@@ -242,7 +242,7 @@ python3 chroma_ask.py
 
 ### D8 · 智能问答（3 h）
 
-目录：`knowledge/Android/demos/ai/ai-d8-ask/`。这是第 1 个 Demo。  
+目录：`knowledge/AI/demos/ai/ai-d8-ask/`。这是第 1 个 Demo。  
 对照卡：[AI-001 | 问答](<AI-001 | 问答.md>) 和 [AI-001,11 | 三项返回](<AI-001,11 | 三项返回.md>)。跑完后遮住「答」，默答 AI6。
 
 | 时段 | 时长 | 任务 | 完成标准 |
@@ -253,7 +253,7 @@ python3 chroma_ask.py
 | 2:20–3:00 | 40 min | 再发送 `{"text":"天气"}`，默答 AI6 | `answer` 是 `不知道` |
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d8-ask
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d8-ask
 python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install "fastapi[standard]" openai
@@ -265,7 +265,7 @@ fastapi dev main.py
 
 ### D9 · Docker（3 h）
 
-目录：`knowledge/Android/demos/ai/ai-d9-docker/`  
+目录：`knowledge/AI/demos/ai/ai-d9-docker/`  
 对照卡：[AI-001,12 | 容器运行](<AI-001,12 | 容器运行.md>)。跑完后遮住「答」。
 
 | 时段 | 时长 | 任务 | 完成标准 |
@@ -281,7 +281,7 @@ fastapi dev main.py
 
 ### D10 · 头像短视频（3 h）
 
-目录：`knowledge/Android/demos/ai/ai-d10-avatar/`。这是第 2 个 Demo。  
+目录：`knowledge/AI/demos/ai/ai-d10-avatar/`。这是第 2 个 Demo。  
 对照卡：[AI-001,3 | 头像视频](<AI-001,3 | 头像视频.md>)。跑完后遮住「答」，默答 AI7。
 
 | 时段 | 时长 | 任务 | 完成标准 |
@@ -292,7 +292,7 @@ fastapi dev main.py
 | 2:30–3:00 | 30 min | 用播放器打开 `avatar.mp4`，默答 AI7 | 画面在动。程序没有打开抖音 |
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d10-avatar
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d10-avatar
 export DASHSCOPE_API_KEY="你的百炼密钥"
 export WORKSPACE_ID="你的业务空间ID"
 python3 avatar.py
@@ -302,7 +302,7 @@ python3 avatar.py
 
 ### D11 · Android 业务问答（3 h）
 
-目录：`knowledge/Android/demos/ai/ai-d11-android/`。这是第 3 个 Demo。  
+目录：`knowledge/AI/demos/ai/ai-d11-android/`。这是第 3 个 Demo。  
 对照卡：[AI-001,4 | Android调用](<AI-001,4 | Android调用.md>)。跑完后遮住「答」，默答 AI8。
 
 | 时段 | 时长 | 任务 | 完成标准 |

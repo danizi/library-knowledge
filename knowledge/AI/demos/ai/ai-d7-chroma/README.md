@@ -3,7 +3,7 @@
 慧灵启事写了 Chroma。教程用内存向量库，所以这一天单独改存储。第一次运行会下载一个小模型。
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d7-chroma
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d7-chroma
 python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install chromadb

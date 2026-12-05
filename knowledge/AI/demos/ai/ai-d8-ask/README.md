@@ -3,7 +3,7 @@
 这是第 1 个 Demo。
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d8-ask
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d8-ask
 python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install "fastapi[standard]" openai

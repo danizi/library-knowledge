@@ -3,7 +3,7 @@
 在本目录执行：
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d0-hello
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d0-hello
 python3 --version
 python3 hello.py
 ```

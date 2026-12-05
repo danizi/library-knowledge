@@ -1,7 +1,7 @@
 # D4
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d4-tool
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d4-tool
 python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install openai

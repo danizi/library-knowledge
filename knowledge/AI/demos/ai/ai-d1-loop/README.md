@@ -1,7 +1,7 @@
 # D1
 
 ```bash
-cd /Users/a1234/xiaomin/library-knowledge/knowledge/Android/demos/ai/ai-d1-loop
+cd /Users/a1234/xiaomin/library-knowledge/knowledge/AI/demos/ai/ai-d1-loop
 python3 loop.py
 ```
 

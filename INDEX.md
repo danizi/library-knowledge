@@ -5,7 +5,7 @@
 
 含 `|` 的卡片文件名，链接写成 `[标题](<knowledge/Android/编码 | 标题.md>)`，用 `<>` 包真实路径；不要写成 `%20%7C`，Cursor 会点不开。
 
-> `knowledge/Android|Web|Tools|Python` 下概念卡正面是问、一句话、一个例子。答、类比、易错、相关、参考折叠。句子一句一个事实。  
+> `knowledge/Android|AI|Web|Tools|Python` 下概念卡正面是问、一句话、一个例子。答、类比、易错、相关、参考折叠。句子一句一个事实。  
 > `JavascriptDemo/` 仍是练习场，不成概念卡。  
 > 学习法和固定项目文档在 `.cursor/docs/`，不占领域编号。
 
@@ -170,41 +170,6 @@
 
 
 
-### AI · 应用
-
-- [AI 学习计划 · 长期胜任路线](knowledge/Android/AI学习计划.md) — **仍待审查**（主线；含 GitHub 查询地址）
-- [AI 练习册 · 14 天 Demo](knowledge/Android/AI练习册.md) — 可选，不当主课表
-- [AI 面试题库](knowledge/Android/AI面试题库.md)
-- [AI 错题库](knowledge/Android/AI错题库.md) — 只记你答歪过的
-- Demo（命名：`ai-d{天}-主题`；与 `nfc-d*` / `bt-d*` 各算各的）
-  - [ai-d0-hello](knowledge/Android/demos/ai/ai-d0-hello/)（D0）
-  - [ai-d1-loop](knowledge/Android/demos/ai/ai-d1-loop/)（D1）
-  - [ai-d2-read](knowledge/Android/demos/ai/ai-d2-read/)（D2）
-  - [ai-d3-deepseek](knowledge/Android/demos/ai/ai-d3-deepseek/)（D3）
-  - [ai-d4-tool](knowledge/Android/demos/ai/ai-d4-tool/)（D4）
-  - [ai-d5-graph](knowledge/Android/demos/ai/ai-d5-graph/)（D5）
-  - [ai-d6-keyword](knowledge/Android/demos/ai/ai-d6-keyword/)（D6）
-  - [ai-d7-chroma](knowledge/Android/demos/ai/ai-d7-chroma/)（D7）
-  - [ai-d8-ask](knowledge/Android/demos/ai/ai-d8-ask/)（D8）
-  - [ai-d9-docker](knowledge/Android/demos/ai/ai-d9-docker/)（D9）
-  - [ai-d10-avatar](knowledge/Android/demos/ai/ai-d10-avatar/)（D10）
-  - [ai-d11-android](knowledge/Android/demos/ai/ai-d11-android/)（D11）
-- [AI-001 | 问答](<knowledge/Android/AI-001 | 问答.md>) — **仍待审查**
-  - [AI-001,1 | 工具调用](<knowledge/Android/AI-001,1 | 工具调用.md>) — **仍待审查**
-  - [AI-001,2 | 检索](<knowledge/Android/AI-001,2 | 检索.md>) — **仍待审查**
-  - [AI-001,3 | 头像视频](<knowledge/Android/AI-001,3 | 头像视频.md>) — **仍待审查**
-  - [AI-001,4 | Android调用](<knowledge/Android/AI-001,4 | Android调用.md>) — **仍待审查**
-  - [AI-001,5 | 运行脚本](<knowledge/Android/AI-001,5 | 运行脚本.md>) — **仍待审查**
-  - [AI-001,6 | 列表循环](<knowledge/Android/AI-001,6 | 列表循环.md>) — **仍待审查**
-  - [AI-001,7 | 读文件](<knowledge/Android/AI-001,7 | 读文件.md>) — **仍待审查**
-  - [AI-001,8 | 模型调用](<knowledge/Android/AI-001,8 | 模型调用.md>) — **仍待审查**
-  - [AI-001,9 | 计算器图](<knowledge/Android/AI-001,9 | 计算器图.md>) — **仍待审查**
-  - [AI-001,10 | Chroma](<knowledge/Android/AI-001,10 | Chroma.md>) — **仍待审查**
-  - [AI-001,11 | 三项返回](<knowledge/Android/AI-001,11 | 三项返回.md>) — **仍待审查**
-  - [AI-001,12 | 容器运行](<knowledge/Android/AI-001,12 | 容器运行.md>) — **仍待审查**
-
-
-
 ### V · View / UI / Compose
 
 - [V-001 | View的定义](<knowledge/Android/V-001 | View的定义.md>)
@@ -254,6 +219,46 @@
 
 - 系统控件：RecyclerView / TabLayout
 - 第三方库：AOP / Router
+
+---
+
+
+
+## AI
+
+### AI · 应用
+
+- [AI 学习计划 · 长期胜任路线](knowledge/AI/AI学习计划.md) — **仍待审查**（主线；含 GitHub 查询地址）
+- [AI 练习册 · 14 天 Demo](knowledge/AI/AI练习册.md) — 可选，不当主课表
+- [AI 面试题库](knowledge/AI/AI面试题库.md)
+- [AI 错题库](knowledge/AI/AI错题库.md) — 只记你答歪过的
+- Demo（命名：`ai-d{天}-主题`；与 `nfc-d*` / `bt-d*` 各算各的）
+  - [ai-d0-hello](knowledge/AI/demos/ai/ai-d0-hello/)（D0）
+  - [ai-d1-loop](knowledge/AI/demos/ai/ai-d1-loop/)（D1）
+  - [ai-d2-read](knowledge/AI/demos/ai/ai-d2-read/)（D2）
+  - [ai-d3-deepseek](knowledge/AI/demos/ai/ai-d3-deepseek/)（D3）
+  - [ai-d4-tool](knowledge/AI/demos/ai/ai-d4-tool/)（D4）
+  - [ai-d5-graph](knowledge/AI/demos/ai/ai-d5-graph/)（D5）
+  - [ai-d6-keyword](knowledge/AI/demos/ai/ai-d6-keyword/)（D6）
+  - [ai-d7-chroma](knowledge/AI/demos/ai/ai-d7-chroma/)（D7）
+  - [ai-d8-ask](knowledge/AI/demos/ai/ai-d8-ask/)（D8）
+  - [ai-d9-docker](knowledge/AI/demos/ai/ai-d9-docker/)（D9）
+  - [ai-d10-avatar](knowledge/AI/demos/ai/ai-d10-avatar/)（D10）
+  - [ai-d11-android](knowledge/AI/demos/ai/ai-d11-android/)（D11）
+- [AI-001 | 问答](<knowledge/AI/AI-001 | 问答.md>) — **仍待审查**
+  - [AI-001,1 | 工具调用](<knowledge/AI/AI-001,1 | 工具调用.md>) — **仍待审查**
+  - [AI-001,2 | 检索](<knowledge/AI/AI-001,2 | 检索.md>) — **仍待审查**
+  - [AI-001,3 | 头像视频](<knowledge/AI/AI-001,3 | 头像视频.md>) — **仍待审查**
+  - [AI-001,4 | Android调用](<knowledge/AI/AI-001,4 | Android调用.md>) — **仍待审查**
+  - [AI-001,5 | 运行脚本](<knowledge/AI/AI-001,5 | 运行脚本.md>) — **仍待审查**
+  - [AI-001,6 | 列表循环](<knowledge/AI/AI-001,6 | 列表循环.md>) — **仍待审查**
+  - [AI-001,7 | 读文件](<knowledge/AI/AI-001,7 | 读文件.md>) — **仍待审查**
+  - [AI-001,8 | 模型调用](<knowledge/AI/AI-001,8 | 模型调用.md>) — **仍待审查**
+  - [AI-001,9 | 计算器图](<knowledge/AI/AI-001,9 | 计算器图.md>) — **仍待审查**
+  - [AI-001,10 | Chroma](<knowledge/AI/AI-001,10 | Chroma.md>) — **仍待审查**
+  - [AI-001,11 | 三项返回](<knowledge/AI/AI-001,11 | 三项返回.md>) — **仍待审查**
+  - [AI-001,12 | 容器运行](<knowledge/AI/AI-001,12 | 容器运行.md>) — **仍待审查**
+
 
 ---
 
