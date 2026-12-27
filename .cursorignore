@@ -2,20 +2,28 @@
 # Kotlin / XML 布局 / Manifest / *.gradle.kts 保留可搜。
 
 # 生成物与本机
-knowledge/Android/demos/**/.gradle/
-knowledge/Android/demos/**/build/
-knowledge/Android/demos/**/.kotlin/
-knowledge/Android/demos/**/.idea/
-knowledge/Android/demos/**/local.properties
-knowledge/Android/demos/**/captures/
-knowledge/Android/demos/**/.externalNativeBuild/
-knowledge/Android/demos/**/.cxx/
+feynman-artifacts/Android/**/demos/**/.gradle/
+feynman-artifacts/Android/**/demos/**/build/
+feynman-artifacts/Android/**/demos/**/.kotlin/
+feynman-artifacts/Android/**/demos/**/.idea/
+feynman-artifacts/Android/**/demos/**/local.properties
+feynman-artifacts/Android/**/demos/**/captures/
+feynman-artifacts/Android/**/demos/**/.externalNativeBuild/
+feynman-artifacts/Android/**/demos/**/.cxx/
 
 # Wrapper 二进制。保留 gradle-wrapper.properties 与 gradlew。
-knowledge/Android/demos/**/gradle/wrapper/gradle-wrapper.jar
+feynman-artifacts/Android/**/demos/**/gradle/wrapper/gradle-wrapper.jar
 
 # 启动图标
-knowledge/Android/demos/**/mipmap-*/
-knowledge/Android/demos/**/ic_launcher*
-knowledge/Android/demos/**/ic_launcher_background.xml
-knowledge/Android/demos/**/ic_launcher_foreground.xml
+feynman-artifacts/Android/**/demos/**/mipmap-*/
+feynman-artifacts/Android/**/demos/**/ic_launcher*
+feynman-artifacts/Android/**/demos/**/ic_launcher_background.xml
+feynman-artifacts/Android/**/demos/**/ic_launcher_foreground.xml
+
+# 本机环境（已在 .gitignore；再藏出 Cursor 文件树）
+.venv/
+.venv-*/
+.vscode/
+
+# impeccable 运行时（藏出文件树）
+.impeccable/

@@ -24,14 +24,14 @@ web
 
 ## Operating Context
 
-本地打开 `.cursor/docs/kanban.html`。正式卡在 `knowledge/Android|AI|Web|Tools|Python/`，索引入口是 `INDEX.md`。学习状态四列：未开始、在学、待审查、已掌握。编辑结果留在这台浏览器。
+本地打开 `feynman-workbench/kanban.html`。正式卡在 `feynman-artifacts/Android|AI|Web|Tools|Python/`，索引入口是 `INDEX.md`。学习状态四列：未开始、在学、待审查、已掌握。编辑结果留在这台浏览器。
 
 ## Capabilities and Constraints
 
 - 过滤：搜索、领域、类型，三条件同时生效。
 - 编辑：标题、状态、领域、类型、标签，以及正文 / 图片 / 时序图 / 类图 / 流程图 / 状态图。拖到另一列等于改状态。
 - 插件是一张登记表，图由对应插件绘制。
-- 不回写 `knowledge/` 下的正式卡。
+- 不回写 `feynman-artifacts/` 下的正式卡。
 - 快照不把「已经写了」标成「已掌握」。已掌握开始是空的，由人自己拖入。
 - 未决：要不要以后把浏览器里的修改导回某张卡。当前不做。
 
@@ -41,7 +41,7 @@ web
 
 ## Evidence on Hand
 
-- `knowledge/` 下已有的正式卡、学习计划、题库、错题库。
+- `feynman-artifacts/` 下已有的正式卡、学习计划、题库、错题库。
 - `INDEX.md` 与卡片文首的「仍待审查 / 仍待审卡 / 待建」。
 - 没有任何人称「已掌握」的记录。示例图是为了展示插件，须标成示例。
 

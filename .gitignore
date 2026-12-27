@@ -5,6 +5,9 @@ Thumbs.db
 # VS Code workspace settings
 .vscode/
 
+# Cursor 项目目录。技能正文仍在 .workbench/
+.cursor/
+
 # Python
 .venv/
 .venv-*/
@@ -22,8 +25,8 @@ build/
 *.log
 
 # 知识看板数据库（在跑服务的那台电脑上）
-.cursor/docs/kanban.sqlite
-.cursor/docs/kanban.sqlite-*
+feynman-workbench/kanban.sqlite
+feynman-workbench/kanban.sqlite-*
 
 # Android / Gradle generated
 .gradle/
@@ -59,4 +62,8 @@ deploymentTargetDropDown.xml
 render.experimental.xml
 
 # Demo generated
-knowledge/Python/demos/py-d5-files/out.json
+feynman-artifacts/Python/demos/py-d5-files/out.json
+
+# impeccable 运行时产物（不进知识树）
+.impeccable/
+
