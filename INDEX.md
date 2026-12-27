@@ -35,9 +35,6 @@
 - [impeccable](.workbench/skills/impeccable/SKILL.md) — 改界面。技能文件当前不在磁盘上
 - [概念卡模板](.workbench/skills/feynman-card/templates/card.md)
 - [过程卡模板](.workbench/skills/draft/templates/runbook.md)
-- [学习计划模板](.workbench/skills/draft/templates/plan.md)
-- [题库模板](.workbench/skills/draft/templates/quiz.md)
-- [错题库模板](.workbench/skills/draft/templates/miss.md)
 
 ## 固定文档
 
@@ -58,9 +55,6 @@
 
 ### ACT · Activity
 
-- [ACT 学习计划 · 7 天稳妥](feynman-artifacts/Android/ACT/track/ACT学习计划.md)
-- [ACT 面试题库](feynman-artifacts/Android/ACT/track/ACT面试题库.md)
-- [ACT 错题库](feynman-artifacts/Android/ACT/track/ACT错题库.md) — 只记你答歪过的，复习优先于题库全表
 - Demo（命名：`act-d{天}-主题`；与 `fg-d*` / `svc-d*` / `br-d*` / `cp-d*` 各算各的）
   - [act-d0-hello](feynman-artifacts/Android/ACT/demos/act-d0-hello/)（D0）
   - [act-d1-two-screens](feynman-artifacts/Android/ACT/demos/act-d1-two-screens/)（D1）
@@ -78,9 +72,6 @@
 
 ### FG · Fragment
 
-- [FG 学习计划 · 11 天稳妥](feynman-artifacts/Android/FG/track/FG学习计划.md)
-- [FG 面试题库](feynman-artifacts/Android/FG/track/FG面试题库.md)
-- [FG 错题库](feynman-artifacts/Android/FG/track/FG错题库.md)
 - Demo（交界工程在 ACT 目录；FG 自有 `fg-d*`）
   - [act-d5-host-fragment](feynman-artifacts/Android/ACT/demos/act-d5-host-fragment/)（D0 · 交界，工程仍在 ACT 目录）
   - [fg-d1-backstack](feynman-artifacts/Android/FG/demos/fg-d1-backstack/)（D1）
@@ -109,9 +100,6 @@
 
 ### SVC · Service
 
-- [SVC 学习计划 · 8 天稳妥](feynman-artifacts/Android/SVC/track/SVC学习计划.md)
-- [SVC 面试题库](feynman-artifacts/Android/SVC/track/SVC面试题库.md)
-- [SVC 错题库](feynman-artifacts/Android/SVC/track/SVC错题库.md)
 - Demo（命名：`svc-d{天}-主题`，目录 `SVC/demos/`；待建）
   - svc-d0-hello … svc-d5-workmanager-boundary（按计划待建）
 - 卡片（待建）
@@ -125,9 +113,6 @@
 
 ### BR · BroadcastReceiver
 
-- [BR 学习计划 · 6 天稳妥](feynman-artifacts/Android/BR/track/BR学习计划.md)
-- [BR 面试题库](feynman-artifacts/Android/BR/track/BR面试题库.md)
-- [BR 错题库](feynman-artifacts/Android/BR/track/BR错题库.md) — 题号 **BR1–**，勿与 ACT「B 档」混淆
 - Demo（命名：`br-d{天}-主题`，目录 `BR/demos/`；待建）
   - br-d0-hello … br-d4-local-vs-system（按计划待建）
 - 卡片（待建）
@@ -140,9 +125,6 @@
 
 ### CP · ContentProvider
 
-- [CP 学习计划 · 5 天稳妥](feynman-artifacts/Android/CP/track/CP学习计划.md)
-- [CP 面试题库](feynman-artifacts/Android/CP/track/CP面试题库.md)
-- [CP 错题库](feynman-artifacts/Android/CP/track/CP错题库.md)
 - Demo（命名：`cp-d{天}-主题`，目录 `CP/demos/`；待建）
   - cp-d0-hello … cp-d3-permission（按计划待建）
 - 卡片（待建）
@@ -154,9 +136,6 @@
 
 ### BT · Bluetooth
 
-- [BT 学习计划 · 12 天稳妥](feynman-artifacts/Android/BT/track/BT学习计划.md)
-- [BT 面试题库](feynman-artifacts/Android/BT/track/BT面试题库.md)
-- [BT 错题库](feynman-artifacts/Android/BT/track/BT错题库.md) — 只记你答歪过的，复习优先于题库全表
 - Demo（命名：`bt-d{天}-主题`；与 `act-d*` / `fg-d*` / `svc-d*` / `br-d*` / `cp-d*` 各算各的）
   - [bt-d0-hello](feynman-artifacts/Android/BT/demos/bt-d0-hello/)（D0）
   - [bt-d1-adapter](feynman-artifacts/Android/BT/demos/bt-d1-adapter/)（D1）
@@ -183,9 +162,6 @@
 
 ### NFC · NFC
 
-- [NFC 学习计划 · 10 天稳妥](feynman-artifacts/Android/NFC/track/NFC学习计划.md)
-- [NFC 面试题库](feynman-artifacts/Android/NFC/track/NFC面试题库.md)
-- [NFC 错题库](feynman-artifacts/Android/NFC/track/NFC错题库.md) — 只记你答歪过的，复习优先于题库全表
 - Demo（命名：`nfc-d{天}-主题`；与 `act-d*` / `bt-d*` 各算各的）
   - [nfc-d0-hello](feynman-artifacts/Android/NFC/demos/nfc-d0-hello/)（D0）
   - [nfc-d1-adapter](feynman-artifacts/Android/NFC/demos/nfc-d1-adapter/)（D1）
@@ -264,10 +240,6 @@
 
 ### AI · 应用
 
-- [AI 学习计划 · 长期胜任路线](feynman-artifacts/AI/track/AI学习计划.md) — **仍待审查**（主线；含 GitHub 查询地址）
-- [AI 练习册 · 14 天 Demo](feynman-artifacts/AI/track/AI练习册.md) — 可选，不当主课表
-- [AI 面试题库](feynman-artifacts/AI/track/AI面试题库.md)
-- [AI 错题库](feynman-artifacts/AI/track/AI错题库.md) — 只记你答歪过的
 - Demo（命名：`ai-d{天}-主题`；与 `nfc-d*` / `bt-d*` 各算各的）
   - [ai-d0-hello](feynman-artifacts/AI/demos/ai-d0-hello/)（D0）
   - [ai-d1-loop](feynman-artifacts/AI/demos/ai-d1-loop/)（D1）
@@ -316,7 +288,6 @@
 
 ### 练习场（非卡片）
 
-- [JS 学习计划](feynman-artifacts/Web/demos/js/JS学习计划.md)
 
 ---
 
@@ -346,9 +317,6 @@
 
 ### PY · Python
 
-- [PY 学习计划 · 1 天速通](feynman-artifacts/Python/track/PY学习计划.md) — 有 Java/Kotlin；**仍待审查**
-- [PY 面试题库](feynman-artifacts/Python/track/PY面试题库.md)
-- [PY 错题库](feynman-artifacts/Python/track/PY错题库.md) — 只记你答歪过的，复习优先于题库全表
 - Demo（命名：`py-d{天}-主题`；与 `ai-d*` / `tl-*` 各算各的）
   - [py-d0-hello](feynman-artifacts/Python/demos/py-d0-hello/)（D0）
   - [py-d1-syntax](feynman-artifacts/Python/demos/py-d1-syntax/)（D1）

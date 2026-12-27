@@ -38,7 +38,7 @@ Activity 是一栋楼的大门和楼层；View 是屋里家具；Fragment 是可
 
 - 新写了 Activity 忘了写进 Manifest。
 - 第二屏也加 `LAUNCHER` → 桌面出现两个图标。
-- 有 `intent-filter` 却把 `exported` 乱开，等于对外暴露入口（题库 A10）。
+- 有 `intent-filter` 却把 `exported` 乱开，等于对外暴露入口。
 - 把业务全堆在 Activity 里（架构卡：界面层要瘦，状态 D4 再进 ViewModel）。
 - 和 Fragment 混：Fragment 不是另一扇系统窗口。
 
@@ -52,7 +52,6 @@ Activity 是一栋楼的大门和楼层；View 是屋里家具；Fragment 是可
 - [FG-001 Fragment](<./FG-001 Fragment.md>) — 窗里的隔断，不是另一栋楼
 - [FG-001.05 Fragment与Activity关联](<./FG-001.05 Fragment与Activity关联.md>) — 宿主管理窗口。单 Activity 的原因见 A9
 - [AAP-001 Android 架构模式](<./AAP-001 Android 架构模式.md>) — Activity 属于界面层，要瘦
-- [ACT面试题库](./ACT面试题库.md) — D1 默答 A10
 - [ACT-001.01 Activity生命周期](<./ACT-001.01 Activity生命周期.md>) — 这扇窗怎么活
 - [ACT-001.02 Intent与传参](<./ACT-001.02 Intent与传参.md>) — 窗口之间怎么送信
 - [ACT-001.03 配置变更与状态](<./ACT-001.03 配置变更与状态.md>) — 旋转谁死谁活；杀进程怎么办

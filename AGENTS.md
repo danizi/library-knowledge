@@ -12,7 +12,7 @@
 
 直接使用 `feynman-mode`。`feynman-mode` 匹配一份剧本。叶子技能只做一件事。用户不必手写技能顺序。
 
-新内容先慢慢起草骨架。领域、章、前缀、目录、计划、题库、错题库分步起草，用户确认后再落盘。
+新内容先慢慢起草骨架。领域、章、前缀、目录分步起草，用户确认后再落盘。
 
 用户已经说出学习动作时，按下表匹配剧本。
 
@@ -20,7 +20,7 @@
 |------|------|------|
 | P0 | 我要学、我要学习、入门、新建学习、开一门 | `start` |
 | P1 | 整章、多日、跨章、教我整章 | `figure-it-out` |
-| P2 | 默答、记错题、帮我做、输出卡、没有对上的大活 | `figure-it-out` |
+| P2 | 默答、帮我做、输出卡、没有对上的大活 | `figure-it-out` |
 | P3 | 教我、讲清楚、忘了、我来讲、教我 D2、教我 ACT D2 | `teach` |
 | P4 | 审卡、卡片纠错 | `review-card` |
 | P5 | 审 demo、代码审查、demo 纠错 | `review-demo` |
@@ -49,7 +49,7 @@
 | 库务叶子 | `.workbench/skills/lookup|draft|commit|review|practice/` | 查找、拟稿、落盘、审查、练习 |
 | 工作台技能 | `.workbench/skills/daily-briefing/` | 简报 |
 
-扩展规则：新口令加一份剧本。当前默认方法是费曼。再造费曼技能时，先确认方法篇，再调用 `feynman-forge`。方法正文放在 `.workbench/knowleddge/`，给人读。技能引用方法篇，不代替方法篇。
+扩展规则：新口令加一份剧本。当前默认方法是费曼。再造费曼技能时，先确认方法篇，再改 `feynman-forge`，然后重新生成。不要直接改生成后的费曼叶子。方法正文放在 `.workbench/knowleddge/`，给人读。技能引用方法篇，不代替方法篇。
 
 ## 路径
 
@@ -63,7 +63,6 @@
 | 看板 | `feynman-workbench/` |
 | 提示词 | `.workbench/prompts/` |
 | 正式卡 | `feynman-artifacts/<领域>/[章/]cards/`（Android 按章；AI/Python/Web/Tools 同层） |
-| 学习跟踪 | `feynman-artifacts/<领域>/[章/]track/`（计划、题库、错题） |
 | 练习 | `feynman-artifacts/<领域>/[章/]demos/`；Web 为 `feynman-artifacts/Web/demos/js/` |
 | 截图 | `feynman-artifacts/<领域>/assets/<编码>/`（按需） |
 | 工作台 | `.workbench/` |
@@ -73,16 +72,16 @@
 ## 工作流
 
 1. 直接使用 `feynman-mode`。先查 `INDEX.md` 与 `feynman-artifacts/` 下已有卡。
-2. 新领域或新章：由 `start` 剧本慢慢起草内容骨架。确认后再建目录、再写跟踪文件。
+2. 新领域或新章：由 `start` 剧本慢慢起草内容骨架。确认后再建目录。
 3. 新想法只写 `.workbench/memory/`。学习法和固定项目文档写 `.workbench/knowleddge/`，不进领域卡。
-4. 新建概念卡：用户先讲，再由 `feynman-card` 复制 `.workbench/skills/feynman-card/templates/card.md` 起草。句式按下面「概念卡合同」。过程卡用 `.workbench/skills/draft/templates/runbook.md`。学习计划、题库、错题库分别复制同目录的 `plan.md`、`quiz.md`、`miss.md`。
+4. 新建概念卡：用户先讲，再由 `feynman-card` 复制 `.workbench/skills/feynman-card/templates/card.md` 起草。句式按下面「概念卡合同」。过程卡用 `.workbench/skills/draft/templates/runbook.md`。
 5. 审查、督促、晋升：由 `feynman-mode` 跑对应剧本。
 6. 改正式卡或 INDEX 时说明「已晋升 / 仍待审查」。
 7. 晋升须先过审卡 / 验收过程卡 / 审 demo。用户确认后才落盘，并更新 `INDEX.md`。未确认不删 memory，也不把未审核笔记当已验证真理写入正式卡。
 
 ## 概念卡合同
 
-写或改 `feynman-artifacts/` 下的概念卡（有「问」的卡）时遵守。学习计划、面试题库、错题库、过程卡、`demos/`、代码和看板不要改成这套排版。
+写或改 `feynman-artifacts/` 下的概念卡（有「问」的卡）时遵守。过程卡、`demos/`、代码和看板不要改成这套排版。
 
 ### 排版
 

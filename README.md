@@ -5,7 +5,7 @@
 | 层 | 路径 |
 |----|------|
 | 工作台 | [`.workbench/`](.workbench/README.md)（技能；入口 `feynman-mode`） |
-| 费曼学习法产物 | [`feynman-artifacts/`](feynman-artifacts/)（`Android` `AI` `Python` `Web` `Tools`，各章 `cards/` `track/` `demos/`）+ [`INDEX.md`](INDEX.md) |
+| 费曼学习法产物 | [`feynman-artifacts/`](feynman-artifacts/)（`Android` `AI` `Python` `Web` `Tools`，各章 `cards/` `demos/`）+ [`INDEX.md`](INDEX.md) |
 | 费曼工作台 | [`feynman-workbench/`](feynman-workbench/) |
 
 **用法**：直接使用 `feynman-mode`。新内容先慢慢起草骨架，确认后再落盘。  

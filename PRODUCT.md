@@ -41,7 +41,7 @@ web
 
 ## Evidence on Hand
 
-- `feynman-artifacts/` 下已有的正式卡、学习计划、题库、错题库。
+- `feynman-artifacts/` 下已有的正式卡。
 - `INDEX.md` 与卡片文首的「仍待审查 / 仍待审卡 / 待建」。
 - 没有任何人称「已掌握」的记录。示例图是为了展示插件，须标成示例。
 
