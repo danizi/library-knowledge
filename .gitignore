@@ -67,3 +67,5 @@ feynman-artifacts/Python/demos/py-d5-files/out.json
 # impeccable 运行时产物（不进知识树）
 .impeccable/
 
+.cursorignore
+
