@@ -24,7 +24,7 @@ web
 
 ## Operating Context
 
-本地打开 `feynman-workbench/kanban.html`。正式卡在 `feynman-artifacts/Android|AI|Web|Tools|Python/`，索引入口是 `INDEX.md`。学习状态四列：未开始、在学、待审查、已掌握。编辑结果留在这台浏览器。
+本地打开 `feynman-workbench/kanban.html`。正式卡在 `feynman-artifacts/Android|AI|Web|Tools|Python/`。看板扫各章 `cards/`。学习状态四列：未开始、在学、待审查、已掌握。编辑结果留在这台浏览器。
 
 ## Capabilities and Constraints
 
@@ -42,7 +42,7 @@ web
 ## Evidence on Hand
 
 - `feynman-artifacts/` 下已有的正式卡。
-- `INDEX.md` 与卡片文首的「仍待审查 / 仍待审卡 / 待建」。
+- 卡片目录里的文件，以及卡片上的「起草中 / 仍待审查 / 仍待审卡 / 待建」。
 - 没有任何人称「已掌握」的记录。示例图是为了展示插件，须标成示例。
 
 ## Product Principles

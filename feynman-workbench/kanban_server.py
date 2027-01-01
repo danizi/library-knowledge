@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent
 
 def find_repo(start):
     for path in [start, *start.parents]:
-        if (path / "INDEX.md").is_file() and (path / "feynman-artifacts").is_dir():
+        if (path / "feynman-artifacts").is_dir():
             return path
     raise FileNotFoundError("找不到仓库根目录")
 
@@ -226,7 +226,7 @@ def derive_column(line, text, exists):
     blob = line + "\n" + (text or "")[:800]
     if (not exists) or ("待建" in line):
         return "todo"
-    if "仍待审查" in blob or "仍待审卡" in blob:
+    if "仍待审查" in blob or "仍待审卡" in blob or "起草中" in blob or "待用户讲" in blob:
         return "review"
     return "doing"
 
@@ -258,6 +258,43 @@ def unique_index_entries():
     return unique
 
 
+def chapter_from_rel(rel):
+    parts = Path(rel).parts
+    if len(parts) >= 4 and parts[0] == "feynman-artifacts":
+        if parts[2] == "cards":
+            return parts[1]
+        return parts[2]
+    return ""
+
+
+def card_file_entries():
+    """概念卡和过程卡都以卡片目录为准。INDEX 还在时，只借用它的章名。"""
+    index_by_path = {entry["path"]: entry for entry in unique_index_entries()}
+    root = REPO / "feynman-artifacts"
+    entries = []
+    for path in sorted(root.glob("**/cards/*.md")):
+        rel = path.relative_to(REPO).as_posix()
+        indexed = index_by_path.get(rel)
+        title = path.stem
+        chapter = indexed["chapter"] if indexed else chapter_from_rel(rel)
+        line = indexed["line"] if indexed else title
+        entries.append({"title": title, "path": rel, "chapter": chapter, "line": line})
+    return entries
+
+
+def unique_source_entries():
+    """先收卡片文件，再补索引里还没有对应文件的练习和待建项。"""
+    seen = set()
+    unique = []
+    for entry in card_file_entries() + unique_index_entries():
+        path = entry["path"]
+        if path in seen:
+            continue
+        seen.add(path)
+        unique.append(entry)
+    return unique
+
+
 def find_legacy_row(stored, path, card_id):
     """旧种子卡 id 不是 path:…，但 path 相同；迁移列状态后删掉旧行。"""
     for row in stored.values():
@@ -271,7 +308,7 @@ def find_legacy_row(stored, path, card_id):
 def sync_from_index(conn):
     stored = {row["id"]: row for row in conn.execute("SELECT * FROM cards").fetchall()}
     fresh_ids = set()
-    for position, entry in enumerate(unique_index_entries()):
+    for position, entry in enumerate(unique_source_entries()):
         file_body, mtime, exists = read_source(entry["path"])
         card_id = "path:" + entry["path"]
         fresh_ids.add(card_id)
@@ -322,7 +359,7 @@ def sync_from_index(conn):
 
 def list_cards(conn):
     sync_from_index(conn)
-    fresh = {("path:" + entry["path"]) for entry in unique_index_entries()}
+    fresh = {("path:" + entry["path"]) for entry in unique_source_entries()}
     rows = conn.execute("SELECT * FROM cards ORDER BY position, title").fetchall()
     return [card_from_row(row) for row in rows if row["id"] in fresh]
 

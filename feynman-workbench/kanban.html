@@ -941,7 +941,7 @@
   <div class="app" id="app">
     <aside class="sidebar" id="sidebar">
       <h1>知识看板</h1>
-      <p class="lede">按索引里的章节过滤。点开后可以在文本和 Markdown 之间换。</p>
+      <p class="lede">按卡片目录里的章节过滤。点开后可以在文本和 Markdown 之间换。</p>
       <div class="search">
         <span class="icon" id="search-icon"></span>
         <input id="q" type="search" placeholder="搜索标题、编码、正文" autocomplete="off" aria-label="搜索卡片" />
@@ -1036,9 +1036,9 @@
         });
       }
       const COLUMNS = [
-        { id: "todo", name: "未开始", tint: "gray", empty: "索引里标了待建、仓库还没有正文的，会在这里。" },
+        { id: "todo", name: "未开始", tint: "gray", empty: "还没有正文的待建项，会在这里。" },
         { id: "doing", name: "在学", tint: "blue", empty: "已经写了、还没标审查的卡在这里。" },
-        { id: "review", name: "待审查", tint: "orange", empty: "文首或索引写了仍待审查、仍待审卡的，会在这里。" },
+        { id: "review", name: "待审查", tint: "orange", empty: "起草中、仍待审查、仍待审卡的，会在这里。" },
         { id: "done", name: "已掌握", tint: "green", empty: "能默答的时候，把卡拖到这里。快照不会替你标已掌握。" }
       ];
       const DOMAINS = ["全部", "Android", "Web", "Tools", "工作台", "示例"];
