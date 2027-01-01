@@ -1,25 +1,19 @@
 ---
 name: review
 description: >-
-  按项目合同审查一份材料。仅在 feynman-mode 或用户明确调用时使用。
+  按项目合同审查一份材料。仅在入口或用户明确调用时使用。
 disable-model-invocation: true
 ---
 
 # 审查
 
-先读 `AGENTS.md`。只检查剧本点名的材料类型。
+先读 `.workbench/skills/feynman-mode/contract.md`。只检查剧本点名的材料类型。
 
 ## 概念卡
 
-遵守 `AGENTS.md` 的概念卡合同，以及 `.workbench/skills/feynman-card/templates/card.md`。
+遵守 `.workbench/skills/feynman-mode/contract.md` 的概念卡合同，以及 `.workbench/skills/feynman-card/templates/card.md`。
 
-1. 「问」只问一件事。遮住下文仍能默答。
-2. 「一句话」每句一个事实。压不成短句就拆卡。
-3. 「例」是一个具体例子。这里写类比不合格。
-4. 「答」用作者自己的话，大约 3 到 8 句。
-5. 一句一个事实。主动语态。一个概念只用一个术语。警告用「不要」开头。
-6. 类比只放在「类比」。
-7. 过程卡保持 `.workbench/skills/draft/templates/runbook.md` 的结构。
+另外检查：标题只装一件事。描述是自己的话。掌握目标写得出。关联卡的链接能打开。空卡只查标题、掌握目标和「待用户讲」，不要要求已经有完整描述。
 
 输出：结论（通过 | 需修改 | 建议拆卡）、问题列表、最小修改补丁、下一步。
 
@@ -35,6 +29,14 @@ disable-model-invocation: true
 
 ## 过程卡
 
-只使用过程卡和它点名的路径。缺图、缺命令、缺预期结果、路径失效，都算阻断。
+遵守 `.workbench/skills/draft/templates/runbook.md`。只使用过程卡和它点名的路径。缺图、缺命令、缺预期结果、路径失效，都算阻断。
 
 输出：复现结论（可复现 | 不可复现）、卡点、验收清单（勾选版）、还缺的证据。
+
+## 其他材料
+
+按剧本点名的验收项检查。剧本没有另写验收项时，只核对路径、完整性和合同约束。
+
+输出：结论、问题列表、最小修改补丁、下一步。
+
+默认只审查。用户确认后才改文件。

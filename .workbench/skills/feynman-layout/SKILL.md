@@ -1,13 +1,13 @@
 ---
 name: feynman-layout
 description: >-
-  创建或核对 feynman-artifacts 目录骨架。仅在 feynman-mode 或用户明确调用时使用。
+  创建或核对 feynman-artifacts 目录骨架。仅在入口或用户明确调用时使用。
 disable-model-invocation: true
 ---
 
-# 建产物目录
+# 建立骨架
 
-先读 `AGENTS.md`。用户确认后才建目录。
+先读 `.workbench/skills/feynman-mode/contract.md`。用户确认后才建目录。
 
 若仓库根上还没有 `feynman-artifacts/`，先建这个根目录。
 
