@@ -1,26 +1,28 @@
 # 卡片索引
 
 按领域浏览；新建或移动卡片后请同步更新本页。  
-费曼学习法产物根目录：`feynman-artifacts/` · 概念卡模板（费曼：问/答/一句话/例或类比/易错）：`[.workbench/skills/feynman-card/templates/card.md](.workbench/skills/feynman-card/templates/card.md)` · 编排：`[.workbench/README.md](.workbench/README.md)`
+费曼学习法产物根目录：`feynman-artifacts/` · 概念卡模板（标题、描述、标签、掌握目标、关联卡）：`[.workbench/skills/feynman-card/templates/card.md](.workbench/skills/feynman-card/templates/card.md)` · 编排：`[.workbench/README.md](.workbench/README.md)`
 
 卡片文件名写成 `编码 标题.md`，层级用点号，例如 `ACT-001.01 Activity生命周期.md`。路径含空格时，链接写成 `[标题](<feynman-artifacts/Android/<章>/cards/编码 标题.md>)`，用 `<>` 包真实路径。
 
-> `feynman-artifacts/Android|AI|Web|Tools|Python` 下概念卡正面是问、一句话、一个例子。答、类比、易错、相关、参考折叠。句子一句一个事实。  
+> `feynman-artifacts/Android|AI|Web|Tools|Python` 下概念卡是标题、描述、标签、掌握目标、关联卡。关联卡用链接跳转。句子一句一个事实。  
 > `demos/js/` 仍是练习场，不成概念卡。  
-> 学习法和固定项目文档在 `.workbench/knowleddge/`，不占领域编号。  
-> 工作台正文在 `.workbench/`。学习技能在 `.workbench/skills/`。直接使用 `feynman-mode`。
+> 学习法在 `.workbench/skills/feynman-forge/`。其他固定项目文档在 `.workbench/knowleddge/`。都不占领域编号。  
+> 工作台正文在 `.workbench/`。技能在 `.workbench/skills/`。直接使用 `feynman-mode`。
 
 ---
 
 ## 工作台
 
 - [工作台说明](.workbench/README.md)
-- [feynman-mode](.workbench/skills/feynman-mode/SKILL.md) — 学习入口
+- [工作台合同](.workbench/skills/feynman-mode/contract.md) — 技能读这里。`AGENTS.md` 只给宿主发现
+- [feynman-mode](.workbench/skills/feynman-mode/SKILL.md) — 工作台入口
 - [Cursor 入口](.cursor/skills/feynman-mode/SKILL.md) — 同上，给 Cursor 发现
 - [feynman-forge](.workbench/skills/feynman-forge/SKILL.md) — 熟读方法篇后造费曼技能
 - [feynman-select](.workbench/skills/feynman-select/SKILL.md)
 - [feynman-audit](.workbench/skills/feynman-audit/SKILL.md)
 - [feynman-source](.workbench/skills/feynman-source/SKILL.md)
+- [feynman-story](.workbench/skills/feynman-story/SKILL.md) — 检查用户编的故事
 - [feynman-compress](.workbench/skills/feynman-compress/SKILL.md)
 - [feynman-card](.workbench/skills/feynman-card/SKILL.md)
 - [feynman-recall](.workbench/skills/feynman-recall/SKILL.md)
@@ -31,6 +33,10 @@
 - [commit](.workbench/skills/commit/SKILL.md)
 - [review](.workbench/skills/review/SKILL.md)
 - [practice](.workbench/skills/practice/SKILL.md)
+- [principle-cut-filler](.workbench/skills/principle-cut-filler/SKILL.md) — 少说废话
+- [principle-plain-on-first-use](.workbench/skills/principle-plain-on-first-use/SKILL.md) — 黑话先讲白话
+- [principle-guard-context](.workbench/skills/principle-guard-context/SKILL.md) — 上下文裁剪
+- [principle-minimize-reader-load](.workbench/skills/principle-minimize-reader-load/SKILL.md) — 减少阅读负担
 - [daily-briefing](.workbench/skills/daily-briefing/SKILL.md) — 每日新闻简报
 - [impeccable](.workbench/skills/impeccable/SKILL.md) — 改界面。技能文件当前不在磁盘上
 - [概念卡模板](.workbench/skills/feynman-card/templates/card.md)
@@ -38,7 +44,7 @@
 
 ## 固定文档
 
-- [费曼学习法](.workbench/knowleddge/费曼学习法.md) — 本库学习行为准则；**仍待审查**
+- [费曼学习法](.workbench/skills/feynman-forge/费曼学习法.md) — 本库学习行为准则；**仍待审查**
 - [学习方法总表](.workbench/knowleddge/学习方法总表.md) — 三个难点对应哪套方法；各篇均 **仍待审查**
   - [主动回忆](.workbench/knowleddge/主动回忆.md)
   - [间隔重复](.workbench/knowleddge/间隔重复.md)
@@ -350,8 +356,8 @@
 
 - 直接使用 [feynman-mode](.workbench/skills/feynman-mode/SKILL.md)
 - 造技能：[feynman-forge](.workbench/skills/feynman-forge/SKILL.md)
-- 费曼叶子：[feynman-select](.workbench/skills/feynman-select/SKILL.md) / [feynman-audit](.workbench/skills/feynman-audit/SKILL.md) / [feynman-source](.workbench/skills/feynman-source/SKILL.md) / [feynman-compress](.workbench/skills/feynman-compress/SKILL.md) / [feynman-card](.workbench/skills/feynman-card/SKILL.md) / [feynman-recall](.workbench/skills/feynman-recall/SKILL.md) / [feynman-layout](.workbench/skills/feynman-layout/SKILL.md) / [feynman-workbench](.workbench/skills/feynman-workbench/SKILL.md)
-- 库务叶子：[lookup](.workbench/skills/lookup/SKILL.md) / [draft](.workbench/skills/draft/SKILL.md) / [commit](.workbench/skills/commit/SKILL.md) / [review](.workbench/skills/review/SKILL.md) / [practice](.workbench/skills/practice/SKILL.md)
+- 费曼技能：[feynman-select](.workbench/skills/feynman-select/SKILL.md) / [feynman-audit](.workbench/skills/feynman-audit/SKILL.md) / [feynman-source](.workbench/skills/feynman-source/SKILL.md) / [feynman-story](.workbench/skills/feynman-story/SKILL.md) / [feynman-compress](.workbench/skills/feynman-compress/SKILL.md) / [feynman-card](.workbench/skills/feynman-card/SKILL.md) / [feynman-recall](.workbench/skills/feynman-recall/SKILL.md) / [feynman-layout](.workbench/skills/feynman-layout/SKILL.md) / [feynman-workbench](.workbench/skills/feynman-workbench/SKILL.md)
+- 库务技能：[lookup](.workbench/skills/lookup/SKILL.md) / [draft](.workbench/skills/draft/SKILL.md) / [commit](.workbench/skills/commit/SKILL.md) / [review](.workbench/skills/review/SKILL.md) / [practice](.workbench/skills/practice/SKILL.md)
 - [每日新闻简报](.workbench/skills/daily-briefing/SKILL.md)
 - [改界面](.workbench/skills/impeccable/SKILL.md) — 技能文件当前不在磁盘上
 
